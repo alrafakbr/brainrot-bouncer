@@ -1,0 +1,10 @@
+dex_build/
+java_build/
+dist/
+dumps/
+jadx_out/
+original.apk
+*.apk
+*.idsig
+*.log
+.DS_Store
